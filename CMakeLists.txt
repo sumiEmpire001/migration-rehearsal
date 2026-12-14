@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.12)
+project(migration_rehearsal_cpp LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(migration_tests cpp/tests/test.cpp)
+target_include_directories(migration_tests PRIVATE cpp/include)
+enable_testing()
+add_test(NAME migration_tests COMMAND migration_tests)
